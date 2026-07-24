@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="
+         http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+
+    <modelVersion>4.0.0</modelVersion>
+
+
+    <!-- 继承根项目 -->
+    <parent>
+
+        <groupId>com.resumeai</groupId>
+
+        <artifactId>resume-ai-agent</artifactId>
+
+        <version>1.0.0</version>
+
+    </parent>
+
+
+    <artifactId>resume-ai-ai</artifactId>
+
+
+
+    <dependencies>
+
+
+        <!-- Spring Boot基础依赖 -->
+        <!-- 提供 @Service @Configuration @Bean 等注解 -->
+        <dependency>
+
+            <groupId>org.springframework.boot</groupId>
+
+            <artifactId>
+                spring-boot-starter
+            </artifactId>
+
+        </dependency>
+
+
+
+        <!-- LangChain4j核心 -->
+        <dependency>
+
+            <groupId>dev.langchain4j</groupId>
+
+            <artifactId>
+                langchain4j
+            </artifactId>
+
+            <version>
+                ${langchain4j.version}
+            </version>
+
+        </dependency>
+
+
+
+        <!-- LangChain4j OpenAI兼容模型 -->
+        <!-- DeepSeek使用OpenAI接口格式 -->
+        <dependency>
+
+            <groupId>dev.langchain4j</groupId>
+
+            <artifactId>
+                langchain4j-open-ai
+            </artifactId>
+
+            <version>
+                ${langchain4j.version}
+            </version>
+
+        </dependency>
+
+
+
+        <dependency>
+            <groupId>com.resumeai</groupId>
+            <artifactId>resume-ai-common</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+</project>

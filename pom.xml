@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="
+         http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+
+    <modelVersion>4.0.0</modelVersion>
+
+
+    <groupId>com.resumeai</groupId>
+
+    <artifactId>resume-ai-agent</artifactId>
+
+    <version>1.0.0</version>
+
+
+    <packaging>
+        pom
+    </packaging>
+
+
+    <modules>
+
+        <module>resume-ai-server</module>
+
+        <module>resume-ai-common</module>
+
+        <module>resume-ai-ai</module>
+
+        <module>resume-ai-rag</module>
+
+    </modules>
+
+
+
+    <properties>
+
+
+        <java.version>
+            17
+        </java.version>
+
+
+        <spring.boot.version>
+            3.3.5
+        </spring.boot.version>
+
+
+        <langchain4j.version>
+            1.0.0
+        </langchain4j.version>
+
+
+        <maven.compiler.source>
+            17
+        </maven.compiler.source>
+
+
+        <maven.compiler.target>
+            17
+        </maven.compiler.target>
+
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+
+        <maven.compiler.parameters>true</maven.compiler.parameters>
+
+
+    </properties>
+
+
+
+    <dependencyManagement>
+
+
+        <dependencies>
+
+
+            <!-- Spring Boot依赖管理 -->
+
+            <dependency>
+
+                <groupId>
+                    org.springframework.boot
+                </groupId>
+
+
+                <artifactId>
+                    spring-boot-dependencies
+                </artifactId>
+
+
+                <version>
+                    ${spring.boot.version}
+                </version>
+
+
+                <type>
+                    pom
+                </type>
+
+
+                <scope>
+                    import
+                </scope>
+
+
+            </dependency>
+
+
+        </dependencies>
+
+
+    </dependencyManagement>
+
+
+</project>

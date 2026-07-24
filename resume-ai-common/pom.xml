@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+
+
+    <modelVersion>4.0.0</modelVersion>
+
+
+    <parent>
+
+        <groupId>com.resumeai</groupId>
+
+        <artifactId>resume-ai-agent</artifactId>
+
+        <version>1.0.0</version>
+
+    </parent>
+
+
+    <artifactId>
+        resume-ai-common
+    </artifactId>
+
+
+    <dependencies>
+        <dependency>
+
+            <groupId>org.projectlombok</groupId>
+
+            <artifactId>lombok</artifactId>
+
+        </dependency>
+
+        <dependency>
+
+            <groupId>
+                org.projectlombok
+            </groupId>
+
+            <artifactId>
+                lombok
+            </artifactId>
+
+            <version>
+                1.18.34
+            </version>
+
+            <scope>
+                provided
+            </scope>
+
+        </dependency>
+
+
+    </dependencies>
+
+
+</project>

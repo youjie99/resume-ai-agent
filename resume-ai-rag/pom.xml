@@ -1,0 +1,56 @@
+<project>
+
+
+    <modelVersion>
+        4.0.0
+    </modelVersion>
+
+
+    <parent>
+
+        <groupId>
+            com.resumeai
+        </groupId>
+
+
+        <artifactId>
+            resume-ai-agent
+        </artifactId>
+
+
+        <version>
+            1.0.0
+        </version>
+
+
+    </parent>
+
+
+
+    <artifactId>
+        resume-ai-rag
+    </artifactId>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.resumeai</groupId>
+            <artifactId>resume-ai-common</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.milvus</groupId>
+            <artifactId>milvus-sdk-java</artifactId>
+            <version>2.6.19</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+        </dependency>
+    </dependencies>
+
+
+</project>
